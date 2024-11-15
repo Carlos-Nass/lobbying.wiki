@@ -1,6 +1,5 @@
 # Lobbying
 
-***
 ## Visão Geral
 
 O ambiente empresarial está cada vez mais dinâmico e competitivo, a gestão eficaz dos recursos humanos é essencial para o sucesso organizacional. O Lobbying visa desenvolver uma plataforma tecnológica para facilitar a filtragem de vagas baseado no perfil comportamental do usuário.
