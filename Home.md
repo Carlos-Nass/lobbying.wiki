@@ -30,4 +30,4 @@ O objetivo principal do Lobbying é desenvolver e implementar uma solução para
 
 * **Gestão de Demandas e Chamados:** Utilização do Jira para gerenciar demandas e chamados, utilizado para planejamento de Sprints.
 
-* ** Publicação:** Releases serão publicadas usando uma pipeline de CI/CD para automatizar o deploy na AWS para o Back-end e na Vercel para o Front-end
+* **Publicação:** Releases serão publicadas usando uma pipeline de CI/CD para automatizar o deploy na AWS para o Back-end e na Vercel para o Front-end
