@@ -18,26 +18,28 @@ Este diagrama demonstra a interação entre os principais componentes do sistema
 
  * A API do Gemini é usado pelo sistema Lobbying para realizar a analise de perfil do usuário. O Gemini pega as perguntas e as respostas do usuário fazendo a analise e associando o usuário a uma das cinco personalidades disponíveis.
 
+## Visão de Contêineres 
+
 ![Diagrama de caso de uso](https://github.com/user-attachments/assets/493a0b63-446c-462a-89d4-dfd622de9d82)
 
 Este diagrama detalha a arquitetura completa do sistema Lobbying, desde a interação do usuário até a comunicação com a API externa e o banco de dados.
 
-Usuário:
+1. Usuário:
 
-O usuário interage com o sistema Lobbying por meio de uma interface gráfica. Ele pode visualizar vagas e realizar testes de personalidade. No caso de uma conta empresarial, o usuário tem funcionalidades adicionais, como cadastrar novas vagas no sistema, além das funções padrão.
+ * O usuário interage com o sistema Lobbying por meio de uma interface gráfica. Ele pode visualizar vagas e realizar testes de personalidade. No caso de uma conta empresarial, o usuário tem funcionalidades adicionais, como cadastrar novas vagas no sistema, além das funções padrão.
 
-Front-end:
+2. Front-end:
 
-Este componente apresenta a interface gráfica que os usuários utilizam para interagir com o sistema. Ele é responsável por captar as ações do usuário e enviar requisições ao back-end no formato JSON, utilizando o protocolo HTTP.
+ * Este componente apresenta a interface gráfica que os usuários utilizam para interagir com o sistema. Ele é responsável por captar as ações do usuário e enviar requisições ao back-end no formato JSON, utilizando o protocolo HTTP.
 
-Back-end:
+3. Back-end:
 
-O back-end, hospedado em um servidor Tomcat, processa as requisições recebidas do front-end. Ele se comunica com o banco de dados PostgreSQL para armazenar e recuperar informações e integra-se à API Gemini para processar os resultados dos testes de personalidade. Todas as comunicações entre o back-end, o banco de dados e a API Gemini utilizam o formato JSON sobre HTTP.
+ * O back-end, hospedado em um servidor Tomcat, processa as requisições recebidas do front-end. Ele se comunica com o banco de dados PostgreSQL para armazenar e recuperar informações e integra-se à API Gemini para processar os resultados dos testes de personalidade. Todas as comunicações entre o back-end, o banco de dados e a API Gemini utilizam o formato JSON sobre HTTP.
 
-Banco de Dados (PostgreSQL):
+4. Banco de Dados (PostgreSQL):
 
-O sistema utiliza o banco de dados PostgreSQL para armazenar dados persistentes, como informações de usuários, vagas, personalidades e tags associadas. O back-end realiza consultas e atualizações no banco de dados para fornecer as informações necessárias ao front-end.
+ * O sistema utiliza o banco de dados PostgreSQL para armazenar dados persistentes, como informações de usuários, vagas, personalidades e tags associadas. O back-end realiza consultas e atualizações no banco de dados para fornecer as informações necessárias ao front-end.
 
-API Gemini:
+5. API Gemini:
 
-A API Gemini é um serviço externo integrado ao sistema Lobbying. Ela processa as perguntas e respostas dos testes de personalidade e retorna o perfil comportamental do usuário. O back-end recebe esses resultados, armazena-os no banco de dados e os envia para o front-end, permitindo que o usuário visualize os resultados.
+ * A API Gemini é um serviço externo integrado ao sistema Lobbying. Ela processa as perguntas e respostas dos testes de personalidade e retorna o perfil comportamental do usuário. O back-end recebe esses resultados, armazena-os no banco de dados e os envia para o front-end, permitindo que o usuário visualize os resultados.
