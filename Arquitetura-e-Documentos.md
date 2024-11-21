@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-![Diagrama de caso de uso](https://github.com/user-attachments/assets/7746d987-b4f0-42d6-9d01-0ef6f318a7c0)
+![Diagrama de caso de uso (1)](https://github.com/user-attachments/assets/9468b608-3b02-471f-bf9d-f9ff7cbadb11)
 
 Este diagrama demonstra a interação entre os principais componentes do sistema Lobbying.
 
