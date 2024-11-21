@@ -62,7 +62,7 @@ Este diagrama ilustra os casos de uso relacionados ao sistema de cadastro, vagas
 
 # Requisitos do Sistema
 
-## Requisitos funcionais
+## Requisitos Funcionais
 
 **RF-001** - O sistema deve permitir o cadastro de usuários.
 
