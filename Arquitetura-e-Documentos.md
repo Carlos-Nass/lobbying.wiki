@@ -54,8 +54,36 @@ Este diagrama ilustra os casos de uso relacionados ao sistema de cadastro, vagas
 
 **Atores**
 
-* Usuário: Usuário padrão do sistema, tem acesso a grande parte das funcionalidades.
+* **Usuário**: Usuário padrão do sistema, tem acesso a grande parte das funcionalidades.
 
-* Empresa: Usuário com permissão de Cadastrar novas vagas no sistema, tem todas as funções que o Usuário possui.
+* **Empresa**: Usuário com permissão de Cadastrar novas vagas no sistema, tem todas as funções que o Usuário possui.
 
-* IA Gemini: Sistema externo que realiza o processamento das respostas do usuário.
+* **IA Gemini**: Sistema externo que realiza o processamento das respostas do usuário.
+
+### Requisitos do Sistema
+
+## Requisitos funcionais
+
+**RF-001** - O sistema deve permitir o cadastro de usuários.
+
+**RF-002**- O sistema deve mostrar os testes de personalidade disponíveis para o usuário 
+
+**RF-003** - O sistema deve receber dados dos testes de comportamento e processá-los.
+
+**RF-004** - O sistema deve ser capaz de recomendar vagas baseado no perfil comportamental.
+
+**RF-005** - O sistema deve permitir o armazenamento dos resultados dos testes e das vagas cadastradas no sistema.
+
+## Requisitos Não-funcionais
+
+**RNF-001** - O sistema deve fornecer segurança tais como proteção de dados sensíveis dos funcionários, garantindo conformidade com regulamentações de privacidade, como GDPR (Regulamento Geral de Proteção de Dados) e LGPD (Lei Geral de Proteção de Dados).
+
+**RNF-002** - O sistema deve ter controle de acesso baseado em papéis para garantir que apenas usuários autorizados tenham acesso a funções do sistema
+
+**RNF-003** - O sistema deve ter resposta rápida, mesmo em períodos de pico de uso.
+
+**RNF-004** - O sistema deve ter capacidade de lidar com grandes volumes de dados.
+
+**RNF-005** - O sistema deve ter uma interface intuitiva e amigável para facilitar o uso por parte dos usuários.
+
+**RNF-006** - O sistema deve ter facilidade de manutenção e atualização do sistema, incluindo correções de bugs e implementação de novos recursos.
