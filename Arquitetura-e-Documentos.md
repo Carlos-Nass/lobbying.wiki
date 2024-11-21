@@ -60,7 +60,7 @@ Este diagrama ilustra os casos de uso relacionados ao sistema de cadastro, vagas
 
 * **IA Gemini**: Sistema externo que realiza o processamento das respostas do usuário.
 
-### Requisitos do Sistema
+# Requisitos do Sistema
 
 ## Requisitos funcionais
 
